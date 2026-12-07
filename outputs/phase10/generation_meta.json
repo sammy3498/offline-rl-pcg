@@ -1,0 +1,31 @@
+{
+  "phase": "phase10_generation",
+  "generator_version": "ground_wall_iql_v2",
+  "height": 16,
+  "width": 373,
+  "num_samples": 5,
+  "generation_method": "iql",
+  "candidate_count": 8,
+  "policy_checkpoint": {
+    "checkpoint": "C:\\Users\\samee\\Downloads\\offline_rl_pcg\\outputs\\phase9\\best_iql_model.pt",
+    "sha256": "143de3b7aa000fc01d22efce0952d595f364c71e9d2e51304617173859c3291d",
+    "epoch": 5,
+    "window_size": 15
+  },
+  "playability_method": "layout assertions and coarse connected-air check, not full physics validation",
+  "platform_length": [
+    1,
+    5
+  ],
+  "horizontal_empty_tiles": [
+    2,
+    3
+  ],
+  "max_platform_vertical_step": 2,
+  "jump_height_px": 90,
+  "min_ground_clearance_empty_rows": 3,
+  "wall_height": [
+    3,
+    5
+  ]
+}

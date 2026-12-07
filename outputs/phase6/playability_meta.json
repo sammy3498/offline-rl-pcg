@@ -1,0 +1,12 @@
+{
+  "phase": "phase6_playability_evaluator",
+  "method": "astar_like_search",
+  "goal": "reach right side of level",
+  "playable_bonus": 4.0,
+  "non_playable_penalty": -4.0,
+  "reward_clip": [
+    -5.0,
+    5.0
+  ],
+  "notes": "playability-focused full-level reward added on top of local phase5 reward"
+}

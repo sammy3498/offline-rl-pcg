@@ -1,0 +1,26 @@
+{
+  "phase": "phase4_offline_transitions",
+  "state_shape": [
+    16,
+    15
+  ],
+  "action_shape": [
+    16
+  ],
+  "next_state_shape": [
+    16,
+    15
+  ],
+  "reward_shape": [
+    1
+  ],
+  "done_shape": [
+    1
+  ],
+  "reward_note": "placeholder rewards set to 0.0 for now; real rewards added in next phase",
+  "done_rule": "done=1 when current column index is width-1, else 0",
+  "num_tile_types": 8,
+  "height": 16,
+  "width": 373,
+  "window_size": 15
+}

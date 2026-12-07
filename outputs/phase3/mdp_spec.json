@@ -1,0 +1,25 @@
+{
+  "phase": "phase3_rl_formulation",
+  "state_definition": "previous WINDOW_SIZE columns of the partially generated level, left-padded with PAD_TILE",
+  "action_definition": "next full column to place",
+  "transition_definition": "append chosen action column to the partial level and slide the window",
+  "episode_start": "empty level",
+  "episode_end": "after width columns are generated",
+  "reward_definition": "placeholder for now, real playability-focused reward added later",
+  "window_size": 15,
+  "pad_tile": "-",
+  "pad_id": 0,
+  "height": 16,
+  "width": 373,
+  "num_tile_types": 8,
+  "state_shape": [
+    16,
+    15
+  ],
+  "action_shape": [
+    16
+  ],
+  "train_pairs": 2690076,
+  "val_pairs": 336446,
+  "test_pairs": 336446
+}

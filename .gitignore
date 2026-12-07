@@ -1,0 +1,37 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backups and temporary files
+backups/
+*.zip
+*.tmp
+
+# External dataset
+data/raw/processed_levels/*
+!data/raw/processed_levels/.gitkeep
+
+# Large intermediate training arrays
+outputs/phase3/*
+!outputs/phase3/*.json
+
+outputs/phase4/*
+!outputs/phase4/*.json
+
+outputs/phase5/*
+!outputs/phase5/*.json
+
+outputs/phase6/*
+!outputs/phase6/*.json
+
+outputs/phase7/action_bank.npy

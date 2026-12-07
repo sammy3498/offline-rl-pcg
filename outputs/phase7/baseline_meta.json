@@ -1,0 +1,17 @@
+{
+  "height": 16,
+  "width": 373,
+  "window_size": 15,
+  "num_states_seen": 867278,
+  "num_unique_actions": 3955,
+  "tiles": {
+    "-": 0,
+    "?": 1,
+    "B": 2,
+    "E": 3,
+    "S": 4,
+    "X": 5,
+    "o": 6,
+    "|": 7
+  }
+}

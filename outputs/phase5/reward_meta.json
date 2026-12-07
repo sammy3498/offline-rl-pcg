@@ -1,0 +1,25 @@
+{
+  "phase": "phase5_reward_design_tuned",
+  "reward_parts": [
+    "ground continuity reward",
+    "bottom ground reward",
+    "bottom emptiness penalty",
+    "floating enemy penalty",
+    "pipe structure reward",
+    "coin placement bonus",
+    "question block placement bonus or penalty",
+    "empty density regularization",
+    "terminal column bonus",
+    "final reward clip to [-3,3]"
+  ],
+  "tile_ids": {
+    "empty": 0,
+    "ground": 5,
+    "enemy": 3,
+    "pipe": 7,
+    "coin": 6,
+    "question": 1,
+    "brick": 2,
+    "player": 4
+  }
+}

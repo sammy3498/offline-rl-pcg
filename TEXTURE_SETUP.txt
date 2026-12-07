@@ -1,0 +1,50 @@
+WALL + DASH UPDATE
+
+Install into the existing offline_rl_pcg project folder (not a new subfolder).
+The 15 PNG files are byte-for-byte restored from animated_texture_update.zip;
+cloud display sizes remain 50% of the original (48x22, 72x33, 96x44).
+Replace src/phase10.py and src/phase12.py and assets/textures/*.png.
+
+In CMD:
+cd /d "C:\Users\samee\Downloads\offline_rl_pcg"
+.venv\Scripts\activate.bat
+python run_phase10.py
+python run_phase12.py
+
+Controls:
+A / D = move left / right (3 px per frame, 25% slower)
+SPACE = jump once per press; while grabbing, boost up the wall by 45 px (half normal jump height)
+W = climb up while grabbing; up direction for dash
+S = climb down while grabbing; down direction for dash
+L = dash once in the held WASD direction; if none, dash facing forward
+M = hold to grab an adjacent wall; release to let go immediately
+Hold WASD for movement/climbing and M to attach. SPACE and L act once per press.
+Wall boosts consume stamina as normal and stop at a ceiling or ledge; releasing M cancels attachment and the boost.
+Dash: eight directions, one charge per landing; no super jump.
+Grab: seven seconds of total attachment per landing; no stamina drain when detached.
+At zero stamina you release and slide while still in contact with a wall. Landing restores stamina.
+Climbing above the top of a wall automatically steps onto it if there is room.
+The stamina bar and dash status are in the top right.
+
+Level design:
+- Ground thickness 2–4 blocks, with continuous ground and gradual elevation changes.
+- Sky platforms are 1–5 blocks long. Consecutive sky platforms have 2–3 empty
+  horizontal tiles and at most 2 tiles of vertical top-to-top difference (64 px,
+  below the 90 px normal-jump apex). No sky platforms overlap in X.
+- At least 3 empty grid rows between sky platforms and ground terrain; ground
+  obstacles have additional clearance checks. Clouds are decorative only.
+- More ground encounters, coins and 1–2 block obstacles. Climbable walls are
+  3–5 blocks tall and use the existing green block art.
+- Generator is still procedural; the trained IQL checkpoints are not touched.
+- Ground-focused design is not a measured 80% player-time guarantee.
+
+Previous release verification: layout constraints checked on 200 seeded levels (200 and 373 columns).
+Movement logic tested with an independent rectangle stand-in: both sides of
+3–5 block walls, 7-second stamina, exhausted wall slide, eight dash directions,
+trail positions, normal jump and representative platform transitions.
+Actual Pygame graphics/window could not be tested because Pygame is unavailable
+in the build environment. Phase 11's original heuristic is unchanged and is not
+full physics-based playability validation.
+
+This update changes only Phase 12 controls and player facing. Phase 10 and all PNGs are unchanged.
+If the previous update is installed, run python run_phase12.py directly; regeneration is not needed.

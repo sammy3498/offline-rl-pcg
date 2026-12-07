@@ -1,0 +1,23 @@
+{
+  "phase": "phase8_offline_rl_architecture",
+  "device": "cpu",
+  "num_tile_types": 8,
+  "height": 16,
+  "window_size": 15,
+  "embed_dim": 32,
+  "hidden_dim": 128,
+  "batch_size": 64,
+  "gamma": 0.99,
+  "expectile": 0.7,
+  "temperature": 3.0,
+  "learning_rate": 0.0003,
+  "reward_mean": -1.1113181114196777,
+  "reward_std": 0.9700610504875183,
+  "models": [
+    "q1",
+    "q2",
+    "v",
+    "policy"
+  ],
+  "algorithm_style": "iql_like_stabilized"
+}

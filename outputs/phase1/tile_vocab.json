@@ -1,0 +1,18 @@
+{
+  "data_dir": "C:\\Users\\samee\\Downloads\\offline_rl_pcg\\data\\raw\\processed_levels",
+  "num_files": 9016,
+  "height": 16,
+  "width": 373,
+  "tiles": {
+    "-": 0,
+    "?": 1,
+    "B": 2,
+    "E": 3,
+    "S": 4,
+    "X": 5,
+    "o": 6,
+    "|": 7
+  },
+  "num_tile_types": 8,
+  "sample_file": "lvl-1.txt"
+}
